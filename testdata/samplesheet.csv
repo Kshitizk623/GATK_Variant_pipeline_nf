@@ -1,0 +1,2 @@
+sample_id,fastq_1,fastq_2
+father,testdata/fastq/father_R1.fq.gz,testdata/fastq/father_R2.fq.gz

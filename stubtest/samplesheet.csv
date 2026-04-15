@@ -1,0 +1,2 @@
+sample_id,fastq_1,fastq_2
+stub1,stubtest/test_R1.fastq.gz,stubtest/test_R2.fastq.gz

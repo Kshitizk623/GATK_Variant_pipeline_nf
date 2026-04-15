@@ -1,0 +1,31 @@
+# Nextflow runtime
+work/
+.nextflow/
+.nextflow*
+
+# Generated outputs
+results/
+results_annotated/
+results_full/
+stub_results/
+test_results/
+funcotator_prepackaged_sources/
+testdata/fastq/
+testdata/ref/
+
+# Logs and reports
+*.trace
+*.timeline
+*.report
+*.dag
+*.log
+
+# Temporary/editor files
+*.swp
+*.swo
+*.un~
+*Zone.Identifier*
+
+# OS noise
+.DS_Store
+Thumbs.db
